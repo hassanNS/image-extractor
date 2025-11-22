@@ -5,7 +5,7 @@
 ### First Time Setup
 1. Double-click **`setup.bat`**
 2. Wait for installation to complete
-3. Done! ✅
+3. Done!
 
 ### Running the Program
 
@@ -92,12 +92,12 @@ python main.py --input data --output output
 
 ## Tips
 
-✅ **DO:**
+**DO:**
 - Place all product images in separate folders under `data/`
 - Use descriptive folder names (they become the output filename)
 - Run `setup.bat` (Windows) or `setup.sh` (Mac/Linux) before first use
 
-❌ **DON'T:**
+**DON'T:**
 - Put images directly in the `data/` folder (use subfolders)
 - Delete the `venv` folder (it's needed to run the program)
 
@@ -109,4 +109,4 @@ See **[README.md](README.md)** for detailed documentation and all options.
 
 ---
 
-**That's it! You're ready to go! 🚀**
+That's it! You're ready to go.

@@ -4,12 +4,12 @@ A Python tool that combines multiple product images into composite grid images, 
 
 ## Features
 
-- ✨ Combine up to 20 images per composite
-- 📐 Automatic grid layout (2x2, 3x3, etc.)
-- 🎨 Optional gridlines for visual separation
-- 🖼️ Configurable image resolution and quality
-- 📁 Smart folder scanning with nested folder support
-- 💾 High-quality JPEG output with 95% quality
+- Combine up to 20 images per composite
+- Automatic grid layout (2x2, 3x3, etc.)
+- Optional gridlines for visual separation
+- Configurable image resolution and quality
+- Smart folder scanning with nested folder support
+- High-quality JPEG output with 95% quality
 
 ## Quick Start (Windows)
 
@@ -17,7 +17,7 @@ A Python tool that combines multiple product images into composite grid images, 
 
 1. **Install Python** (if not already installed)
    - Download Python 3.8 or higher from [python.org](https://www.python.org/downloads/)
-   - ⚠️ **Important**: Check "Add Python to PATH" during installation
+   - Important: Check "Add Python to PATH" during installation
 
 2. **Run Setup**
    - Double-click `setup.bat`
@@ -44,7 +44,7 @@ data/
 
 **Option A: Quick Run (Default Settings)**
 - Double-click `run.bat`
-- Processes `data` folder → outputs to `output` folder
+- Processes data folder and outputs to output folder
 - Default: 4 images per composite with gridlines
 
 **Option B: Custom Settings**
@@ -56,7 +56,7 @@ data/
 | Script | Purpose |
 |--------|---------|
 | `setup.bat` | One-time setup: creates virtual environment and installs dependencies |
-| `run.bat` | Quick run with default settings (data → output, 4 images, gridlines on) |
+| `run.bat` | Quick run with default settings (data to output, 4 images, gridlines on) |
 | `run_custom.bat` | Interactive mode - customize all settings |
 
 ## Command-Line Usage (Advanced)
@@ -222,5 +222,3 @@ Free to use for personal and commercial projects.
 For issues or questions, check the error messages printed by the program. They usually explain what went wrong and how to fix it.
 
 ---
-
-**Happy Image Processing! 🎨📸**
